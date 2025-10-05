@@ -1,0 +1,34 @@
+<h1>Task List</h1>
+
+<ul>
+    <li *ngFor="let item of tasks" appHighlight>
+        <p>{{ item.title }}</p>
+        <p>{{ item.description }}</p> 
+    </li>
+    
+</ul>
+
+<p *ngIf="tasks.length === 0">No tasks available.</p>
+ 
+<input [(ngModel)]="newTitle" placeholder="Enter new task title"> 
+<input [(ngModel)]="newDescription" placeholder="Enter new task description">
+<p> {{newTitle}}</p>
+<p> {{newDescription}}</p>
+
+
+<input [formControl] = "newTitle1" placeholder="Enter new task title"/>
+
+
+<div *ngIf="newTitle1.touched && newTitle1.invalid" >
+  * Title is required
+</div>
+
+<input
+  [formControl]="newDescription1"
+  placeholder="Enter new task description (validated)"
+/>
+<div *ngIf="newDescription1.touched && newDescription1.invalid" >
+  * Description is required
+</div>
+
+<button (click)="onSubmit()">Add new Task</button>
