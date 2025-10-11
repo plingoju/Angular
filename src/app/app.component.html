@@ -333,8 +333,21 @@
 <!-- * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * -->
 <!-- <app-tasklist></app-tasklist>
  <app-products></app-products> 
-<!-- <app-titlecolor></app-titlecolor> -->
+<!- <app-titlecolor></app-titlecolor> -->
 <!-- <app-sections></app-sections> -->
 
-<app-products></app-products>
-<router-outlet />
+<!-- <app-products></app-products> -->
+
+<nav class="navbar">
+  <div class="nav-left">
+    <h2>My Application</h2>
+    <button (click)="goToHome()">Home</button>
+    <button (click)="goToWishlist()">Show Books</button>
+  </div>
+
+  
+</nav>
+
+
+
+<router-outlet></router-outlet>
