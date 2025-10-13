@@ -14,6 +14,7 @@ import { TitlecolorComponent } from './titlecolor/titlecolor.component';
 import { SectionsComponent } from './titlecolor/sections/sections.component';
 import { HomeComponent } from './pages/home/home.component';
 import { WishlistComponent } from './pages/wishlist/wishlist.component';
+import { FormComponent } from './form/form.component';
 
 @NgModule({
   declarations: [
@@ -27,6 +28,7 @@ import { WishlistComponent } from './pages/wishlist/wishlist.component';
     SectionsComponent,
     HomeComponent,
     WishlistComponent,
+    FormComponent,
     
     
   ],

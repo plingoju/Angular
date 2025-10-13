@@ -9,11 +9,11 @@ import { Router } from '@angular/router';
 export class AppComponent {
   constructor(private router : Router){}
 
-  goToHome(){
-    this.router.navigate(['/home']);
+  goToForm() {
+    this.router.navigate(['/form']);
   }
 
-  goToWishlist(){
-    this.router.navigate(['./wishlist']);
+  goToProducts() {
+    this.router.navigate(['/products']);
   }
 }
