@@ -8,8 +8,11 @@ import { ProductsComponent } from './products/products.component';
 const routes: Routes = [
   {path:'', redirectTo: 'form', pathMatch: 'full'},
   {path:'form', component : FormComponent},
-  {path:'products', component : ProductsComponent},
-  {path:'**', redirectTo: 'home'}
+  {path: 'products',
+    loadChildren: () =>
+      import('./products/products.module').then(m => m.ProductsModule)
+  },
+  { path: '**', redirectTo: 'form' }
 ];
 
 @NgModule({

@@ -15,6 +15,7 @@ import { SectionsComponent } from './titlecolor/sections/sections.component';
 import { HomeComponent } from './pages/home/home.component';
 import { WishlistComponent } from './pages/wishlist/wishlist.component';
 import { FormComponent } from './form/form.component';
+import { ProductsModule } from './products/products.module';
 
 @NgModule({
   declarations: [
@@ -37,7 +38,8 @@ import { FormComponent } from './form/form.component';
     AppRoutingModule,
     FormsModule,
     ReactiveFormsModule,
-    HttpClientModule  
+    HttpClientModule,
+    ProductsModule  
 
   ],
   providers: [],
