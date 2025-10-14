@@ -24,7 +24,7 @@ import { ProductsModule } from './products/products.module';
     HighlightDirective,
     TaskdetailComponent,
     StatusFilterPipe,
-    ProductsComponent,
+    
     TitlecolorComponent,
     SectionsComponent,
     HomeComponent,
@@ -38,8 +38,8 @@ import { ProductsModule } from './products/products.module';
     AppRoutingModule,
     FormsModule,
     ReactiveFormsModule,
-    HttpClientModule,
-    ProductsModule  
+    HttpClientModule
+    
 
   ],
   providers: [],
